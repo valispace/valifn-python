@@ -13,7 +13,7 @@ beautifulsoup4==4.11.2 # Screen-scraping library
 deepdiff==6.2.3 # Deep Difference and Search of any Python object/data (recreate objects by adding deltas to each other)
 docx-mailmerge2==0.6.2 # Performs a Mail Merge on docx (Microsoft Office Word) files
 docx2python==2.5.0 # Extract content from docx files
-docxtpl==0.16.5 # Python docx template engine
+docform>=1.1.0 # Python docx template engine
 htmldocx==0.0.6 # Convert html to docx
 jira==3.4.1 # Python library for interacting with JIRA via REST APIs
 more-itertools==9.0.0 # More routines for operating on iterables, beyond itertools
